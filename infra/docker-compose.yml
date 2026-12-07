@@ -86,7 +86,7 @@ services:
       - langgraph-net
 
   prometheus:
-    image: prom/prometheus:v3.15.1
+    image: prom/prometheus:v3.16.0
     container_name: langgraph-prometheus
     profiles: [observability]
     command:
@@ -102,7 +102,7 @@ services:
       - langgraph-net
 
   grafana:
-    image: grafana/grafana:13.2.4
+    image: grafana/grafana:13.3.2
     container_name: langgraph-grafana
     profiles: [observability]
     environment:
